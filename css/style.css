@@ -16,4 +16,5 @@ body {
 nav ul {
     display: flex;
     gap: 20px;
+    justify-content: center;
 }
